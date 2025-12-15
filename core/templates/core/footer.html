@@ -1,0 +1,154 @@
+<!-- FOOTER PREMIUM REORGANISÉ -->
+<footer class="library-footer">
+  <div class="container py-5">
+
+    <div class="row gy-5 align-items-start">
+
+      <!-- À PROPOS -->
+      <div class="col-md-4">
+        <h5 class="footer-title mb-3">À propos</h5>
+
+        <p class="footer-text small mb-3">
+          Une application innovante pour gérer votre bibliothèque, participer à des quiz et gagner des récompenses.
+        </p>
+
+        <p class="footer-text small mb-3">
+          <strong>Application élaborée par :</strong><br>
+          JELTHI Hajar, SAAD Youmna, BOUHRICH Manal
+        </p>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-md-4 text-md-center">
+        <h5 class="footer-title mb-3">Contact</h5>
+        <p class="footer-text small mb-2">
+          <i class="fas fa-envelope me-2"></i>45010330@parisnanterre.fr
+        </p>
+        <p class="footer-text small mb-2">
+          <i class="fas fa-phone me-2"></i>+33 234 567 8900
+        </p>
+        <p class="footer-text small mb-0">
+          <i class="fas fa-map-marker-alt me-2"></i>Nanterre
+        </p>
+      </div>
+
+      <!-- CHATBOT + ICONES -->
+      <div class="col-md-4 text-md-end text-center">
+
+        <a href="/chatbot/" class="footer-chatbot-btn mb-4 d-inline-block">
+          🤖 Besoin d'aide ? Ouvrir le chatbot
+        </a>
+
+        <!-- Icônes sociales en BAS -->
+        <div class="footer-social d-flex justify-content-center mt-4">
+          <a href="#" class="footer-icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-icon"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <hr class="footer-separator my-4">
+
+    <div class="text-center small footer-bottom">
+      © {{ current_year }} Bibliothèque – Tous droits réservés.
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- =================== STYLE LOCAL FOOTER =================== -->
+<style>
+.library-footer {
+    background: linear-gradient(135deg, #0d6efd, #1052a3, #1e3c72, #2a5298);
+    background-size: 400% 400%;
+    animation: gradientShiftFooter 14s ease infinite;
+    color: white;
+}
+
+/* Animation */
+@keyframes gradientShiftFooter {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Titres */
+.footer-title {
+    text-transform: uppercase;
+    color: #ffc107;
+    font-weight: 700;
+}
+.footer-title::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: #ffc107;
+    margin-top: 6px;
+    border-radius: 2px;
+}
+
+/* Textes */
+.footer-text {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* Icônes sociales */
+.footer-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 193, 7, 0.15);
+    border: 1px solid rgba(255, 193, 7, 0.35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffc107;
+    font-size: 1.1rem;
+    transition: 0.3s ease;
+}
+
+.footer-icon:hover {
+    background: #ffc107;
+    color: #0d6efd;
+    transform: translateY(-3px) scale(1.15);
+    box-shadow: 0 0 10px #ffc107;
+}
+
+/* Bouton chatbot */
+.footer-chatbot-btn {
+    background: #ffc107;
+    color: #000;
+    padding: 12px 26px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 14px rgba(255, 193, 7, 0.35);
+}
+.footer-chatbot-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(255, 193, 7, 0.45);
+}
+
+/* Footer bottom */
+.footer-separator {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+.footer-bottom {
+    color: rgba(255, 255, 255, 0.75);
+}
+.footer-social {
+    gap: 15px !important;  
+}
+
+</style>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
